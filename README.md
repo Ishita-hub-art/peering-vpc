@@ -87,5 +87,3 @@ Region selector hidden in the console | Read the region from the URL (`ap-southe
 #   Cost and Cleanup:-
 Only the EC2 instances cost money, so after testing I terminated them and deleted the peering connection, Internet Gateway, subnets, and VPCs.
 
-#  Next Steps
-- Add a third VPC to show peering is not transitive
